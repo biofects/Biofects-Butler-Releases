@@ -21,6 +21,10 @@ On devices with the existing public `com.biofects.butler` app, install the newer
 
 After connecting, open **Settings** for the optional PayPal donation link. A labeled ad can appear at the top of Settings. **Assist Profile** lets each display choose a Home Assistant pipeline with its own conversation agent, prompt, and voice. **Home Assistant default** follows the preferred pipeline and offers a Piper override when available.
 
+## Wake-word previews
+
+The [Hey Santa preview](https://github.com/biofects/Biofects-Butler-Releases/releases/tag/hey-santa-wakeword-preview.1) includes experimental openWakeWord and microWakeWord models for noncommercial testing.
+
 ## Verify before installing
 
 Public releases include `SHA256SUMS`, the certificate report `APK-SIGNATURE.txt`, the permissions report `APK-PERMISSIONS.txt`, and `SECURITY-REPORT.md` with build, test, lint, and scanner status.
