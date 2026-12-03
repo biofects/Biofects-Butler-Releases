@@ -25,6 +25,8 @@ After connecting, open **Settings** for the optional PayPal donation link. A lab
 
 The [Hey Santa preview](https://github.com/biofects/Biofects-Butler-Releases/releases/tag/hey-santa-wakeword-preview.1) includes experimental openWakeWord and microWakeWord models for noncommercial testing.
 
+The [Wake Word Roster preview](https://github.com/biofects/Biofects-Butler-Releases/releases/tag/butler-wakeword-roster-preview.1) adds Pickle Rick, Hey Bender, Hey Homer, Hey Butler, and Hey HAL.
+
 ## Verify before installing
 
 Public releases include `SHA256SUMS`, the certificate report `APK-SIGNATURE.txt`, the permissions report `APK-PERMISSIONS.txt`, and `SECURITY-REPORT.md` with build, test, lint, and scanner status.

@@ -1,0 +1,18 @@
+{
+  "type": "micro",
+  "version": 2,
+  "wake_word": "Hey Butler",
+  "author": "Biofects",
+  "website": "https://biofects.com/butler/",
+  "model": "hey_butler.tflite",
+  "trained_languages": [
+    "en"
+  ],
+  "micro": {
+    "probability_cutoff": 0.6,
+    "sliding_window_size": 2,
+    "feature_step_size": 10,
+    "tensor_arena_size": 65536,
+    "minimum_esphome_version": "2024.7.0"
+  }
+}
