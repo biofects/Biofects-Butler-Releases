@@ -2,6 +2,12 @@
 
 Biofects Butler is an Android dashboard and voice companion for Home Assistant. Download the signed APK from the latest release. Each release lists its minimum Home Assistant integration version. [Android downloads](https://github.com/biofects/Biofects-Butler-Releases/releases/latest) · [Home Assistant integration](https://github.com/biofects/Biofects-Butler)
 
+## What’s new in 1.2.0
+
+Home Assistant integration 1.2.0 adds a **Recent visits** panel to the Butler Security screen. Select a doorbell visit to play a Frigate clip inline next to its LLM Vision caption. Set up the camera mappings and timeline in Home Assistant. [Integration setup](https://github.com/biofects/Biofects-Butler#doorbell-visits-in-butler-dashboards)
+
+Android 1.2.0 uses production build 84, with the same package and signing certificate as build 83. [Android release and verification files](https://github.com/biofects/Biofects-Butler-Releases/releases/tag/v1.2.0)
+
 ## What’s new in 1.1.0
 
 - Santa Claus appears in a glass snow globe with falling snow while Butler listens and speaks. Flying reindeer cross the North Pole backdrop.
@@ -9,7 +15,7 @@ Biofects Butler is an Android dashboard and voice companion for Home Assistant. 
 
 ## Install or update
 
-1. Install the Biofects Butler integration through HACS or its release ZIP. Integration 1.1.0 is the recommended pairing for Android 1.1.0.
+1. Install the Biofects Butler integration through HACS or its release ZIP. Integration 1.2.0 is the recommended pairing for Android 1.2.0.
 2. Download the signed APK and verify it using the instructions below. Enable installation from the source you use to open the APK on your device.
 3. Install the APK, open Butler, and connect to Home Assistant. Remote addresses require HTTPS. To use local HTTP, enter the full HTTP address and approve the warning.
 
