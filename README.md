@@ -2,6 +2,14 @@
 
 Biofects Butler is an Android dashboard and voice companion for Home Assistant. Download the signed APK from the latest release. Each release lists its minimum Home Assistant integration version. [Android downloads](https://github.com/biofects/Biofects-Butler-Releases/releases/latest) · [Home Assistant integration](https://github.com/biofects/Biofects-Butler)
 
+## What’s new in 2.0.0
+
+- Home Assistant’s Butler Layout Center controls pages, panels, views, cards, forms, and per-display layouts.
+- Butler Design AI can edit drafts, discover Home Assistant entities and actions, and convert an existing Home Assistant dashboard into a Butler draft.
+- Security visits pair a recording with its LLM Vision caption. Cookbook, Calendar, weather, and the talking avatar use the published Butler layout.
+
+Android 2.0.0 is signed build 88. Update the Home Assistant integration to 2.0.0 first, then install the APK over the existing app. [Android release and verification files](https://github.com/biofects/Biofects-Butler-Releases/releases/tag/v2.0.0)
+
 ## What’s new in 1.2.0
 
 Home Assistant integration 1.2.0 adds a **Recent visits** panel to the Butler Security screen. Select a doorbell visit to play a Frigate clip inline next to its LLM Vision caption. Set up the camera mappings and timeline in Home Assistant. [Integration setup](https://github.com/biofects/Biofects-Butler#doorbell-visits-in-butler-dashboards)
@@ -15,7 +23,7 @@ Android 1.2.0 uses production build 84, with the same package and signing certif
 
 ## Install or update
 
-1. Install the Biofects Butler integration through HACS or its release ZIP. Integration 1.2.0 is the recommended pairing for Android 1.2.0.
+1. Install the Biofects Butler integration through HACS or its release ZIP. Integration 2.0.0 is the recommended pairing for Android 2.0.0.
 2. Download the signed APK and verify it using the instructions below. Enable installation from the source you use to open the APK on your device.
 3. Install the APK, open Butler, and connect to Home Assistant. Remote addresses require HTTPS. To use local HTTP, enter the full HTTP address and approve the warning.
 
